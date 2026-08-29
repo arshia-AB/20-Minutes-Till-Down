@@ -1,33 +1,180 @@
-# untildawn
+# 20 Minutes Till Down ⏳🔫
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+A **survival action/shooter** with pixel-art graphics and 360° shooting, built with **Java** and **libGDX**.
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+Inspired by *20 Minutes Till Dawn* — survive endless waves of enemies for 20 minutes, level up, collect powerful abilities, and hold out until dawn.
 
-## Platforms
+---
 
-- `core`: Main module with the application logic shared by all platforms.
-- `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
+## 🎮 About the Game
 
-## Gradle
+Throughout the game you control your character and use different weapons to fight off endless waves of enemies. Gain experience (XP) to level up and pick up random abilities to build powerful combinations and boost your survival chances. Watch out for getting surrounded by enemies, and try to survive until the timer runs out (or defeat the final boss).
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
+## ✨ Features
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `lwjgl3:jar`: builds application's runnable jar, which can be found at `lwjgl3/build/libs`.
-- `lwjgl3:run`: starts the application.
-- `test`: runs unit tests (if any).
+- 🔫 Fast-paced, challenging gameplay with 360° shooting
+- ⏱️ Selectable match duration: 2, 5, 10, or 20 minutes
+- 🧙 5 playable Heroes with different stats
+- 🔫 3 distinct weapons
+- ⚡ 5 upgradable abilities tied to the level-up system
+- 👾 Varied enemies plus a final boss (Elder)
+- 💾 Full save/load system
+- 🏆 Online scoreboard with multiple sorting options
+- 🌐 Bilingual support (English and French)
+- 🎯 Toggleable Auto-Aim system
+- 🛠️ Several cheat codes for easier testing
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+## 🖼️ Screenshots
+
+<p align="center">
+  <img src="screenshots/login.png" width="45%" alt="Login Screen">
+  <img src="screenshots/hero-weapon-select.png" width="45%" alt="Hero & Weapon Select">
+</p>
+<p align="center">
+  <img src="screenshots/main-menu.png" width="45%" alt="Main Menu">
+  <img src="screenshots/scoreboard.png" width="45%" alt="Scoreboard">
+</p>
+
+## 🎬 Gameplay
+
+<p align="center">
+  <img src="screenshots/gameplay.gif" width="600" alt="Gameplay GIF">
+</p>
+
+## 🕹️ Controls
+
+The controls below are the defaults and can be remapped from the **Settings** menu.
+
+| Key / Input | Action |
+|---|---|
+| `W` `A` `S` `D` | Move (diagonal movement with two keys at once) |
+| Left mouse click | Shoot toward the cursor |
+| `Space` | Toggle Auto-Aim |
+| `R` | Reload weapon |
+| `Esc` | Pause menu |
+
+## 🧙 Heroes
+
+| Hero | Speed | HP |
+|---|---|---|
+| Shana | 4 | 4 |
+| Diamond | 1 | 7 |
+| Scarlet | 5 | 3 |
+| Lilith | 3 | 5 |
+| Dasher | 10 | 2 |
+
+## 🔫 Weapons
+
+| Weapon | Ammo Max | Reload Time | Projectiles | Damage |
+|---|---|---|---|---|
+| Revolver | 6 | 1s | 1 | 20 |
+| Shotgun | 2 | 1s | 4 | 10 |
+| SMGs Dual | 24 | 2s | 1 | 8 |
+
+## ⚡ Abilities
+
+Every time your character levels up, a new ability is granted (either random, or a pick-one-of-three):
+
+| Ability | Description |
+|---|---|
+| Vitality | Increases max HP by 1 |
+| Damager | +25% weapon damage for 10 seconds |
+| Procrease | +1 projectile per shot |
+| Amocrease | +5 max ammo capacity |
+| Speedy | 2x movement speed for 10 seconds |
+
+XP required to go from level `i` to `i+1`: **`20i`** new XP (each dropped pickup = 3 XP).
+
+## 👾 Enemies
+
+- **Tree** — a static obstacle, randomly placed on the map at the start of the game.
+- **Tentacle Monster** — the simplest enemy; just walks toward the player. `HP: 25`
+- **Eyebat** — fires a bullet at the player every 3 seconds. `HP: 50`
+- **Elder (Boss Fight)** — spawns after half the match time has passed, dashes toward the player every 5 seconds, and is surrounded by a shrinking barrier that damages the player on contact. `HP: 400`
+
+Enemy spawn rate increases as the match progresses.
+
+## 🎯 Game Over
+
+The game ends in one of three ways:
+1. The player selects **Give Up** from the Pause menu.
+2. The character's lives reach zero (loss).
+3. The match timer runs out (win).
+
+Final score is calculated as:
+
+```
+Score = survive_time(seconds) × kills
+```
+
+## 📋 Menus
+
+- **Sign Up / Login** — includes a Guest option, a security question, and a random avatar
+- **Main Menu** — access to Settings, Profile, Pre-game, and Scoreboard
+- **Settings** — audio, music, controls, language, black & white mode
+- **Profile** — change username/password, custom avatar, delete account
+- **Pre-game** — choose Hero, weapon, and match duration
+- **Pause** — resume, view active cheat codes and abilities, Give Up
+- **Scoreboard** — top 10 players, sortable by Score / Username / Kills / survival time
+
+## 🛠️ Cheat Codes
+
+For easier testing:
+- Reduce remaining time by 1 minute
+- Add a character level
+- Gain an extra life (only when at 0 lives)
+- Jump straight to the Boss Fight
+
+## 💾 Save System
+
+The game can be saved from the Pause menu, and the player can resume from that exact point even after closing and reopening the app. User data is stored as JSON.
+
+## 🌐 Language
+
+The game supports two languages — **English** (default) and **French** — switchable from Settings. All menus, messages, and errors are fully bilingual.
+
+## 🛠️ Tech Stack
+
+- **Language:** Java
+- **Framework:** [libGDX](https://libgdx.com/)
+- **Architecture:** MVC
+- **Build tool:** Gradle
+- **Data storage:** JSON
+
+## 📦 Installation & Running
+
+### Requirements
+- JDK 17 or higher
+- Gradle (or the bundled `gradlew`)
+
+### Run from source
+
+```bash
+git clone https://github.com/USERNAME/20minutestilldown.git
+cd 20minutestilldown
+./gradlew lwjgl3:run
+```
+
+### Download a prebuilt release
+
+Grab a prebuilt Windows/Mac/Linux build from the [Releases](https://github.com/USERNAME/20minutestilldown/releases) page.
+
+## 🧩 Building
+
+```bash
+./gradlew lwjgl3:dist
+```
+
+The final executable will be generated in `lwjgl3/build/libs/`.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## 📬 Contact
+
+- GitHub: [@USERNAME](https://github.com/USERNAME)
+
+---
+
+<p align="center">Made with ❤️ and libGDX</p>
