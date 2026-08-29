@@ -27,12 +27,12 @@ Throughout the game you control your character and use different weapons to figh
 ## 🖼️ Screenshots
 
 <p align="center">
-  <img src="screenshots/login.png" width="45%" alt="Login Screen">
-  <img src="screenshots/hero-weapon-select.png" width="45%" alt="Hero & Weapon Select">
+  <img src="screenshots/mainpage.png" width="45%" alt="main page">
+  <img src="screenshots/selecthero.png" width="45%" alt="Hero & Weapon Select">
 </p>
 <p align="center">
-  <img src="screenshots/main-menu.png" width="45%" alt="Main Menu">
-  <img src="screenshots/scoreboard.png" width="45%" alt="Scoreboard">
+  <img src="screenshots/setting.png" width="45%" alt="setting">
+  <img src="screenshots/Scoreboard" width="45%" alt="Scoreboard">
 </p>
 
 ## 🎬 Gameplay
