@@ -32,7 +32,7 @@ Throughout the game you control your character and use different weapons to figh
 </p>
 <p align="center">
   <img src="screenshots/setting.png" width="45%" alt="setting">
-  <img src="screenshots/Scoreboard" width="45%" alt="Scoreboard">
+  <img src="screenshots/scoreboard" width="45%" alt="Scoreboard">
 </p>
 
 ## 🎬 Gameplay
