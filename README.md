@@ -32,13 +32,13 @@ Throughout the game you control your character and use different weapons to figh
 </p>
 <p align="center">
   <img src="screenshots/setting.png" width="45%" alt="setting">
-  <img src="screenshots/scoreboard" width="45%" alt="Scoreboard">
+  <img src="screenshots/scoreboard.png" width="45%" alt="Scoreboard">
 </p>
 
 ## 🎬 Gameplay
 
 <p align="center">
-  <img src="screenshots/gameplay.gif" width="600" alt="Gameplay GIF">
+  <img src="screenshots/gif.gif" width="600" alt="Gameplay GIF">
 </p>
 
 ## 🕹️ Controls
