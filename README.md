@@ -173,7 +173,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📬 Contact
 
-- GitHub: [@USERNAME](https://github.com/USERNAME)
+- GitHub: [@USERNAME](https://github.com/arshia-AB)
 
 ---
 
