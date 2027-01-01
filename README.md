@@ -144,36 +144,34 @@ The game supports two languages — **English** (default) and **French** — swi
 ## 📦 Installation & Running
 
 ### Requirements
-- JDK 17 or higher
-- Gradle (or the bundled `gradlew`)
+- JDK 22 (the source level in `build.gradle` and `lwjgl3/build.gradle`)
+- Git and a graphical desktop. The repository includes a Gradle wrapper.
 
 ### Run from source
 
 ```bash
-git clone https://github.com/USERNAME/20minutestilldown.git
-cd 20minutestilldown
-./gradlew lwjgl3:run
+git clone https://github.com/arshia-AB/20-Minutes-Till-Down.git
+cd 20-Minutes-Till-Down
+sh gradlew lwjgl3:run
 ```
 
-### Download a prebuilt release
-
-Grab a prebuilt Windows/Mac/Linux build from the [Releases](https://github.com/USERNAME/20minutestilldown/releases) page.
+On Windows, use `gradlew.bat lwjgl3:run` from Command Prompt. The first launch downloads the Gradle distribution and dependencies.
 
 ## 🧩 Building
 
 ```bash
-./gradlew lwjgl3:dist
+sh gradlew lwjgl3:jar
 ```
 
-The final executable will be generated in `lwjgl3/build/libs/`.
+Look for the desktop JAR in `lwjgl3/build/libs/`. See [the desktop build script](lwjgl3/build.gradle) for platform-specific tasks.
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
 
 ## 📬 Contact
 
-- GitHub: [@USERNAME](https://github.com/arshia-AB)
+- GitHub: [@arshia-AB](https://github.com/arshia-AB)
 
 ---
 
